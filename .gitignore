@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tooling/cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local env/config
+.env
+.env.*
+
+# Runtime/local data
+storage/chats/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
